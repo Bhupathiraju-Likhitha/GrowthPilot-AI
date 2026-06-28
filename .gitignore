@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.env
+.env
+venv/
+.venv/
+.pytest_cache/
+.python-version
+
+# Hindsight / credentials
+.hindsight/
+*.key
+*.pem
+*.crt
+*.cache
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+.npm/
+yarn-error.log
+pnpm-debug.log
+package-lock.json
+yarn.lock
+
+# IDE / editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
+.DS_Store
+Thumbs.db
+
+# OS temp files
+*.tmp
+*.temp
+*.bak
+*~
+
+# Local project artifacts
+frontend/dist/
+backend/__pycache__/
+frontend/__pycache__/
+
+# OneDrive / Windows temp
+~$*
